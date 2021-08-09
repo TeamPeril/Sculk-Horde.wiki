@@ -1,0 +1,7 @@
+# Ancient Large Tile
+
+## Description
+Ancient Large Tile is a type of ancient building block used to construct sculk-related structures from an unknown era of the past. It is a remnant of an ancient civilization that no longer exists.
+
+## Usage
+This ancient material is purely decorative and serves no other purpose.
