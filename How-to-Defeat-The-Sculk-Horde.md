@@ -1,1 +1,26 @@
-# How to Defeat The Sculk Horde
+# Introduction
+Whether or not the Sculk Horde has only just started to consume your world, or it already has assimilated it, you can take back the overworld and defeat the Sculk Horde. All Sculk Infestation can be purified and returned back to normal. Additionally, the Sculk Horde
+# There are 3 Different Aspects to Defeating the Sculk Horde
+1. Starving it of Resources.
+2. Taking out Spreaders.
+3. Reversing the Infestation.
+
+The following will go into more detail about these topics:
+
+## Starving the Horde of Resources
+* The Sculk Horde feeds off life to survive, whether that be plants or living creatures and turns it into Sculk Mass.
+* Things such as villages, flowers, and wild animals allow the Sculk Horde to continuously feed by turning them into Mass.
+* Removing these things from the grasp of the Sculk Horde prevent it from turning life into mass.
+* Killing Sculk creatures, **permanently** removes resources from the Horde. This is because these creatures require resources to produce.
+
+# Taking out Spreaders
+* The Sculk Node serves as a tool for the Gravemind to organize and spread infestation in the local area. Destroying this Node, while difficult, will massively help stopping the spread.
+* Sculk Bee Hives serve as a home for Sculk Bees to gather resources and spread infection. Destroying these will help reduce spread. However, these hives produce resources vital to reversing infestation.
+* Sculk Mites burrow into mobs to turn their health into mass. Killing them is vital.
+* Sculk Spore Spreaders spread infection to mobs and spread infestation to blocks. Kill them.
+
+# Reversing the Infestation
+* All forms of Sculk Infestation is completely reversible.
+* The Infestation Purifier Item is the key to reversing the infestation.
+* Making the [Infestation Purifier](https://github.com/TeamPeril/Sculk-Horde/wiki/Infestation-Purifier) requires materials that only be located in Sculk Infested Areas.
+* Collecting these materials may not be possible in the earliest stages of Sculk Infestation and you may need to wait until.
