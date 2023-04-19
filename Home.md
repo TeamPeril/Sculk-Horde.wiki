@@ -3,6 +3,7 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 ## Frequently Asked Questions.
 * [How to Defeat the Sculk Horde?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-to-Defeat-The-Sculk-Horde)
 * [How does the Sculk Horde Spread?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-does-the-Sculk-Horde-Spread)
+## Directory.
 * [Items](https://github.com/TeamPeril/Sculk-Hoard/wiki/Items)
 * [Blocks](https://github.com/TeamPeril/Sculk-Hoard/wiki/Blocks)
 * [Mobs](https://github.com/TeamPeril/Sculk-Hoard/wiki/Mobs)
