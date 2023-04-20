@@ -1,5 +1,7 @@
 # Introduction
-Whether or not the Sculk Horde has only just started to consume your world, or it already has assimilated it, you can take back the overworld and defeat the Sculk Horde. All Sculk Infestation can be purified and returned back to normal. Additionally, the Sculk Horde
+> What is this and how do I get rid of it???
+
+Whether or not the Sculk Horde has only just started to consume your world, or it already has assimilated it, you can take back the overworld and defeat the Sculk Horde. All Sculk Infestation can be purified and returned back to normal.
 # There are 3 Different Aspects to Defeating the Sculk Horde
 1. Starving it of Resources.
 2. Taking out Spreaders.
