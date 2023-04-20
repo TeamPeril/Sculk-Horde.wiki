@@ -23,6 +23,6 @@ The following will go into more detail about these topics:
 
 # Reversing the Infestation
 * All forms of Sculk Infestation is completely reversible.
-* The Infestation Purifier Item is the key to reversing the infestation.
-* Making the [Infestation Purifier](https://github.com/TeamPeril/Sculk-Horde/wiki/Infestation-Purifier) requires materials that only be located in Sculk Infested Areas.
+* The [Infestation Purifier](https://github.com/TeamPeril/Sculk-Horde/wiki/Infestation-Purifier) Item is the key to reversing the infestation.
+* Making the Infestation Purifier requires materials that only be located in Sculk Infested Areas.
 * Collecting these materials may not be possible in the earliest stages of Sculk Infestation and you may need to wait until.
