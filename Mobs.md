@@ -3,7 +3,7 @@ Sculk Mobs are an essential component to the Sculk Horde. From combat units to i
 
 ## Infector Class Mobs
 * ### [The Sculk Mite](https://github.com/TeamPeril/Sculk-Horde/wiki/SculkMite)
-* ### The Sculk Spore Spewer
+* ### [The Sculk Spore Spewer](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spore-Spewer)
 * ### The Sculk Bee
 
 ## Melee Class Mobs
