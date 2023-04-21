@@ -8,7 +8,7 @@ Sculk Mobs are an essential component to the Sculk Horde. From combat units to i
 
 ## Melee Class Mobs
 * ### The Sculk Mite Aggressor
-* ### The Sculk Zombie
+* ### [The Sculk Zombie](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Zombie)
 * ### The Sculk Ravager
 * ### The Sculk Hatcher
 
