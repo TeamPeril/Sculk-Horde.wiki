@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find information on all the blocks added by the mod, including their functions and any special features they may have. Use this page to learn about these blocks and don't forget, for the best experience, consider purchasing a server from [Bisect Hosting](https://bisecthosting.com/mikeatron) to play with your friends.
 
-## Functional
+# Functional Blocks
 * ### Sculk Node
 * ### Sculk Summoner
 * ### Block of Sculk Mass
@@ -10,7 +10,7 @@ Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find inform
 * ### Sculk Bee Nest
 * ### Sculk Bee Nest Cell
 
-## Flora
+# Flora Blocks
 * ### Small Shroom
 * ### Shroom Culture
 * ### Spike
@@ -18,7 +18,7 @@ Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find inform
 * ### Sculk Short Grass
 * ### Sculk Grass
 
-## Decorative
+# Decorative Blocks
 * ### Living Rock Block
 * ### Infested Stone
 * ### Infested Sand
