@@ -1,5 +1,26 @@
-# Blocks
+# Introduction
+Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find information on all the blocks added by the mod, including their functions and any special features they may have. Use this page to learn about these blocks and don't forget, for the best experience, consider purchasing a server from [Bisect Hosting](https://bisecthosting.com/mikeatron) to play with your friends.
 
-* [Ancient Large Bricks](https://github.com/Mikeatron-User/Sculk-Hoard/wiki/Ancient-Large-Bricks)
-* [Ancient Large Tile](https://github.com/Mikeatron-User/Sculk-Hoard/wiki/Ancient-Large-Tile)
-* [Crust](https://github.com/Mikeatron-User/Sculk-Hoard/wiki/Crust)
+## Functional
+* ### Sculk Node
+* ### Sculk Summoner
+* ### Block of Sculk Mass
+* ### Living Rock Root Block
+* ### Calcite Ore
+* ### Sculk Bee Nest
+* ### Sculk Bee Nest Cell
+
+## Flora
+* ### Small Shroom
+* ### Shroom Culture
+* ### Spike
+* ### Tendrils
+* ### Sculk Short Grass
+* ### Sculk Grass
+
+## Decorative
+* ### Living Rock Block
+* ### Infested Stone
+* ### Infested Sand
+* ### Infested Deepslate
+* ### Infested Log
