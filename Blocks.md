@@ -4,7 +4,7 @@ Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find inform
 # Functional Blocks
 * ### Sculk Node
 * ### Sculk Summoner
-* ### Block of Sculk Mass
+* ### [Block of Sculk Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Block-of-Sculk-Mass)
 * ### Living Rock Root Block
 * ### Calcite Ore
 * ### Sculk Bee Nest
