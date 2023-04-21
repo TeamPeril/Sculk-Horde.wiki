@@ -10,7 +10,7 @@ Sculk Mobs are an essential component to the Sculk Horde. From combat units to i
 * ### [The Sculk Mite Aggressor](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite-Aggressor)
 * ### [The Sculk Zombie](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Zombie)
 * ### [The Sculk Ravager](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Ravager)
-* ### The Sculk Hatcher
+* ### [The Sculk Hatcher](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Hatcher)
 
 ## Ranged Class Mobs 
 * ### The Sculk Spitter
