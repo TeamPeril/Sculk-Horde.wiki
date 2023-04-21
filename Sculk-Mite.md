@@ -1,4 +1,5 @@
 # Introduction
+The Sculk Mite is a small mob that seeks out all living things in an attempt to spread the Sculk.
 ![sculk_mite](https://user-images.githubusercontent.com/70152741/233514983-cea89140-f22e-424e-973e-36c97e2b8c78.gif)
 
 # Stats
