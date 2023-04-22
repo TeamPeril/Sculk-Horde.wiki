@@ -17,9 +17,9 @@ The following will go into more detail about these topics:
 
 # Taking out Spreaders
 * The Sculk Node serves as a tool for the Gravemind to organize and spread infestation in the local area. Destroying this Node, while difficult, will massively help stopping the spread.
-* Sculk Bee Hives serve as a home for Sculk Bees to gather resources and spread infection. Destroying these will help reduce spread. However, these hives produce resources vital to reversing infestation.
-* Sculk Mites burrow into mobs to turn their health into mass. Killing them is vital.
-* Sculk Spore Spreaders spread infection to mobs and spread infestation to blocks. Kill them.
+* Sculk Bee Hives serve as a home for [Sculk Bees](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee) to gather resources and spread infection. Destroying these will help reduce spread. However, these hives produce resources vital to reversing infestation.
+* [Sculk Mites](https://github.com/TeamPeril/Sculk-Horde/wiki/SculkMite) burrow into mobs to turn their health into mass. Killing them is vital.
+* [Sculk Spore Spewers](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spore-Spewer) spread infection to mobs and spread infestation to blocks. Kill them.
 
 # Reversing the Infestation
 * All forms of Sculk Infestation is completely reversible.
