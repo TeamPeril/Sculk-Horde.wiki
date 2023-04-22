@@ -9,7 +9,7 @@ Whether or not the Sculk Horde has only just started to consume your world, or i
 
 The following will go into more detail about these topics:
 
-## Starving the Horde of Resources
+# Starving the Horde of Resources
 * The Sculk Horde feeds off life to survive, whether that be plants or living creatures and turns it into Sculk Mass.
 * Things such as villages, flowers, and wild animals allow the Sculk Horde to continuously feed by turning them into Mass.
 * Removing these things from the grasp of the Sculk Horde prevent it from turning life into mass.
