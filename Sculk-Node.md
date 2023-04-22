@@ -1,7 +1,7 @@
 # Introduction
 The Sculk Node is a localized brain that allows the Gravemind to control the infestation within the surrounding area.
 
-![Uploading 2023-04-21_20.54.14.png…]()
+![sculk_node](https://user-images.githubusercontent.com/70152741/233754363-0b34e647-ca1f-4a98-9676-2fd1be340ebd.png)
 
 
 # Features
