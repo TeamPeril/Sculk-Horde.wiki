@@ -1,5 +1,5 @@
 # Introduction
-Sculk Mobs are an essential component to the Sculk Horde. From combat units to infector units, there is plenty of ways for the horde to dish out some damage.
+Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find detailed information on all the mobs that roam the Sculk Horde world, including their behavior, stats, and other useful details.
 
 ## Infector Class Mobs
 * ### [The Sculk Mite](https://github.com/TeamPeril/Sculk-Horde/wiki/SculkMite)
