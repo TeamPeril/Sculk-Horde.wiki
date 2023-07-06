@@ -1,16 +1,19 @@
 # Introduction
 
-At first, it may be unclear how the infestation starts, but it is very simple: Sculk Mites. They spawn naturally in deep dark biomes and infect mobs and spawn all sorts of nasty infestation near them.
+Infestation all originates from one place: The Sculk Tomb. This tomb was crafted to contain the Horde at all costs. Unleashing it would mean the assimilation of the overworld.
+
+![image](https://github.com/TeamPeril/Sculk-Horde/assets/70152741/2e88b0b7-ae6b-4621-9627-fa1ebca5d61b)
 
 # Important Details
 
-Since these critters are the only Sculk mobs that spawn naturally, that means that they will only spawn if a player is near the deep dark. You better hope that you did not spawn near one, otherwise world infestation will start immediately. Avoid the deep dark at all costs, or else your world will be assimilated if you are too weak to defend it. 
+The Sculk Tomb is a mysterious structure that spawns at the world's origin; [0,0,0]. The Sculk Horde is dormant by default, but can be activated by a mechanism in this tomb. be weary, once you activate it, there is no turning back.
 
-These critters will feed off the local population of mobs that spawn near by. Creatures like bats and hostile mobs are ripe for feeding the horde near the deep dark. Unknowing adventures who enter the deep dark are also a fresh source of mass for the horde. Its best you keep your fellow adventures in check and warn them of the dangers of the deep dark.
+The easiest way to find this location is to craft a compass. The compass always points towards 0,0 in a Minecraft world. Waiting for you inside is valuable loot, and resources necessary to [defeat the Sculk Horde.](https://github.com/TeamPeril/Sculk-Horde/wiki/How-to-Defeat-The-Sculk-Horde).
+
+No one is sure to the origin of this location. It is heavily fortified, clearly designed to keep the Sculk Inside. The beings that designed this place clearly had some experimentation going on, maybe even worship.
 
 # Best Practices
 
-1. Avoid the deep dark.
-2. Spread awareness of the dangers of the deep dark.
-3. Avoid getting assimilated by Sculk Mites.
-4. Pray.
+1. Enter this dungeon prepared.
+2. Spread awareness of the dangers of the this place.
+3. Pray.
