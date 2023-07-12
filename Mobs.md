@@ -2,7 +2,7 @@
 Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find detailed information on all the mobs that roam the Sculk Horde world, including their behavior, stats, and other useful details.
 
 ## Infector Class Mobs
-* ### [The Sculk Mite](https://github.com/TeamPeril/Sculk-Horde/wiki/SculkMite)
+* ### [The Sculk Mite](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite)
 * ### [The Sculk Spore Spewer](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spore-Spewer)
 * ### [The Sculk Bee](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee)
 
