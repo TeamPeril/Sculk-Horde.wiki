@@ -1,0 +1,17 @@
+# Introduction
+The Sculk Node is a structure that serves as a localized brain for the Gravemind.
+
+![2023-07-12_03 04 05](https://github.com/TeamPeril/Sculk-Horde/assets/70152741/227ee472-3e8f-46ec-9a1b-46b22b3ff0db)
+
+# Information
+* Continuously infects blocks around itself.
+* Loads chunks around itself.
+* Builds a protective barrier made of two layers. It can repair itself.
+* Can be located by a very loud heart beat that can be heard from sever blocks away.
+* Spawns several [Living Rock Structures](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Living-Rock-Structure) around itself.
+* Can only spawn from Sculk spreading. Sculk Nodes do not spawn near each other.
+* Can be destroyed permanently.
+* Requires diamond tools to break shell open and destroy.
+
+# Lore
+Sculk Nodes are an intelligent lifeform all packaged within a sturdy shell. It serves as a localized brain for the Gravemind. It controls all Sculk Horde related actions in the area it spawns in. Having one of these spawn immediately makes the threat of the Sculk Horde in the area extremely deadly as it strategizes against the enemies of the Sculk Horde. Going anywhere near this is not recommended, its deafining heart beat is enough to drive anyone mad.
