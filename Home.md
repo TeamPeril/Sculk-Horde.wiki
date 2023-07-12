@@ -8,3 +8,4 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [Items](https://github.com/TeamPeril/Sculk-Hoard/wiki/Items)
 * ### [Blocks](https://github.com/TeamPeril/Sculk-Hoard/wiki/Blocks)
 * ### [Mobs](https://github.com/TeamPeril/Sculk-Hoard/wiki/Mobs)
+* ### [Structures](https://github.com/TeamPeril/Sculk-Horde/wiki/Structures)
