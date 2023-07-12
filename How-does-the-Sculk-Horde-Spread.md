@@ -9,7 +9,7 @@ The Ancient Sculk Node is a living block that spawns in the Sculk Tomb Dungeon a
 ## The Sculk Mite
 [The Sculk Mite](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite) is an infector-class unit that will borrow into victims at 50% or less health, turning their health into Sculk Mass for the horde. You will know if a mob is burrowed into if they have the Infected Status Effect. When the effect ends, it will take a chunk of your health and spawn mite(s) and more importantly, a Sculk Organic Mass block. This mass block will spawn enemies and spread infestation to the blocks around it.
 
->**NOTE:** This entity spawns naturally in the deep dark biome. This is often where the infestation will start of a world.
+>**NOTE:** This entity spawns naturally in the deep dark biome & the Sculk Tomb.
 
 ## The Sculk Spore Spewer
 [The Sculk Spore Spewer](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spore-Spewer) is an infector-class unit that does not move. It spreads the infection status effect to mobs around it, regardless of their health. It also spreads Sculk Infestation to nearby blocks notably faster. It has a lot of health, but cannot really fight back.
