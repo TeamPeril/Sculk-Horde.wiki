@@ -1,5 +1,9 @@
-# Welcome to the Sculk-Hoard wiki!
+# Welcome to the Sculk-Hoard wiki! 
+
 Welcome to the Sculk Horde Wiki! Here you'll find information about everything related to the Sculk Horde mod, including its mechanics, features, and how to get started. Whether you're a seasoned player or just starting out, this wiki has everything you need to know about this exciting mod. So come explore the Sculk Horde and uncover the secrets it holds!
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W7W0N08K7)
+
 # Frequently Asked Questions
 * ### [How does Infestation of a World Begin?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-Does-the-Sculk-Horde-Infestation-Begin%3F)
 * ### [How to Defeat the Sculk Horde?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-to-Defeat-The-Sculk-Horde)
