@@ -1,0 +1,7 @@
+# Introduction
+The Sculk Horde mod has several systems that work together to make the horde an intelligent and powerful threat to the player.
+
+# The Different Systems
+* ### [The Sculk Mass System](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mass-System)
+* ### The Gravemind System
+* ### The Reinforcement System
