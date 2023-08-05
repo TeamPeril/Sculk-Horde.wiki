@@ -12,6 +12,9 @@ The easiest way to find this location is to craft a compass. The compass always 
 
 No one is sure to the origin of this location. It is heavily fortified, clearly designed to keep the Sculk Inside. The beings that designed this place clearly had some experimentation going on, maybe even worship.
 
+# Activation
+To trigger the start of the spread of the Sculk Horde, you must enter the bottom-most chamber of the Sculk Tomb. In this chamber, Sculk Sensors will trigger the Ancient Sculk Node. This will only work if there is a player in survival mode near the Ancient Sculk Node.
+
 # Best Practices
 
 1. Enter this dungeon prepared.
