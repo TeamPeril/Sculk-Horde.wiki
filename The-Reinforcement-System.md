@@ -1,5 +1,5 @@
 # Introduction
-Reinforcements in this mod is how the Sculk Horde summons mobs to be used for combat and utility. Depending on the state of the Gravemind will determine how the Horde reacts to threats in it's environment. Every unit costs a resource called [Sculk Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mass-System) to summon.
+Reinforcements in this mod is how the Sculk Horde summons mobs to be used for combat and utility. Depending on the state of the [Gravemind](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Gravemind-System) will determine how the Horde reacts to threats in it's environment. Every unit costs a resource called [Sculk Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mass-System) to summon.
 
 # How does it Work?
 The main source of reinforcements you will encounter will be through [Sculk Summoners](https://www.youtube.com/watch?v=KxV9EUaIjAA). When triggered through Sculk Sensors, Sculk Summoners will collect information about their environment and the type of threat they are dealing with and send this information and a reinforcement request to the Gravemind. The Gravemind will determine what unit(s) are appropriate to summon. It will then summon the reinforcements in the world at the desired location. 
