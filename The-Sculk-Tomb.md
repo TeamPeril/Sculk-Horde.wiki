@@ -6,7 +6,7 @@ The Sculk Tomb is the source of the Sculk Infestation. It spawns exactly once at
 # Features
 * This dungeon contains loot for players to find. This loot can vary from Ancient City Loot to regular dungeon loot.
 * [Sculk Mites](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite) and [Sculk Aggressors](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite-Aggressor) will spawn throughout this dungeon and around it. Be weary.
-* An ancient block can be found here that has been dormant and lost to time.
+* An Ancient Sculk Node can be found here that has been dormant and lost to time. Triggering it will cause the start of the Sculk Infestation of your world.
 
 # Lore
 * The Sculk Tomb is an old, sturdy built structure that was one inhabited by some sort of intelligent entities. They were clearly advanced enough to master architecture and building fortification. 
