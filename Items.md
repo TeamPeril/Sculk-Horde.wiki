@@ -6,7 +6,7 @@
 * ### Sculk Acid
 
 # Developer Items
-* ### [Warden Beef](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Gravemind-System)
+* ### [Warden Beef](https://github.com/TeamPeril/Sculk-Horde/wiki/Warden-Beef)
 * ### The Dev Wand
 * ### The Infestation Conversion Wand
 * ### The Raid Wand
