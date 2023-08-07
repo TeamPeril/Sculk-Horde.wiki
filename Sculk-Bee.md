@@ -13,3 +13,4 @@ The Sculk Bee is a utility mob that generates [mass](https://github.com/TeamPeri
 * Two variants: The Harvester and the Infestor.
 * The Infestor seeks out flowers and grass to spread Infestation.
 * The Harvester seeks out Sculk Flora like shrooms to harvest them for [Sculk Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mass-System).
+* Spawn from Sculk Bee Nests. It serves as their home.
