@@ -6,11 +6,9 @@ Infestation all originates from one place: The Sculk Tomb. This tomb was crafted
 
 # Important Details
 
-The Sculk Tomb is a mysterious structure that spawns at the world's origin; [0,0,0]. The Sculk Horde is dormant by default, but can be activated by a mechanism in this tomb. be weary, once you activate it, there is no turning back.
+The Sculk Tomb is a mysterious structure that spawns at the world's origin; [0,0,0]. The Sculk Horde is dormant by default, but can be activated by the [Ancient Sculk Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node) in this tomb. be weary, once you activate it, there is no turning back.
 
 The easiest way to find this location is to craft a compass. The compass always points towards 0,0 in a Minecraft world. Waiting for you inside is valuable loot, and resources necessary to [defeat the Sculk Horde.](https://github.com/TeamPeril/Sculk-Horde/wiki/How-to-Defeat-The-Sculk-Horde).
-
-No one is sure to the origin of this location. It is heavily fortified, clearly designed to keep the Sculk Inside. The beings that designed this place clearly had some experimentation going on, maybe even worship.
 
 # Activation
 To trigger the start of the spread of the Sculk Horde, you must enter the bottom-most chamber of the Sculk Tomb. In this chamber, Sculk Sensors will trigger the Ancient Sculk Node. This will only work if there is a player in survival mode near the Ancient Sculk Node.
@@ -20,3 +18,6 @@ To trigger the start of the spread of the Sculk Horde, you must enter the bottom
 1. Enter this dungeon prepared.
 2. Spread awareness of the dangers of the this place.
 3. Pray.
+
+# Lore
+No one is sure to the origin of this location. It is heavily fortified, clearly designed to keep the Sculk Inside. The beings that designed this place clearly had some experimentation going on, maybe even worship.
