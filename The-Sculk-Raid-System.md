@@ -10,7 +10,7 @@ Additionally, if you get the Sculk Lure effect from a Sculk Spore Spewer, your l
 A Sculk Enderman will be sent to investigate the location. If it is not killed within 8 Minutes, the next stage of the Raid will start.
 
 # Finding a Spawn Location
-The Gravemind will attempt to find a suitable spawn location for units to spawn. The units will spawn further away from the raid location. Generally speaking, it will attempt to locate a flat-ish area to spawn these mobs in with a suitable path to the raid location. If the location meets all the correct criteria for a suitable raid, Wave 1 will begin.
+The Gravemind will attempt to find a suitable spawn location for units to spawn. The units will spawn further away from the raid location. Generally speaking, it will attempt to locate a flat-ish area to spawn these mobs in with a suitable path to the raid location. If the location meets all the correct criteria for a suitable raid, Wave 1 will begin. If no suitable spawn location is found, the raid will fail and not be commenced.
 
 # Waves
 There are currently 10 waves. Each wave last a maximum of 15 minutes. A wave will end once it reaches the alloted time or if you kill all wave participants. Wave participants will have the glowing effect. Each wave you will meet an army of Sculk foes escorting Sculk Creepers. These creepers will attempt to destroy Priority Raid Targets like doors, crafting tables, beds, etc. It is your job to stop them from destroying these objectives. The escorts of these creepers will attempt to stop you from killing these creepers.
