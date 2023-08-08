@@ -7,7 +7,7 @@ Currently, this is a in-development feature. If you wish to enable it, eat [Ward
 Additionally, if you get the Sculk Lure effect from a Sculk Spore Spewer, your location will be tracked and all positions you visited will be investigated to scout out for Priority Raid Targets.
 
 # Scouting
-A Sculk Enderman will be sent to investigate the location. If it is not killed within 8 Minutes, the next stage of the Raid will start.
+A Sculk Enderman will be sent to investigate the location. If it is not killed within 8 Minutes, the next stage of the Raid will start. If you do manage to kill the Sculk Enderman, you will have successfully prevented the raid!
 
 # Finding a Spawn Location
 The Gravemind will attempt to find a suitable spawn location for units to spawn. The units will spawn further away from the raid location. Generally speaking, it will attempt to locate a flat-ish area to spawn these mobs in with a suitable path to the raid location. If the location meets all the correct criteria for a suitable raid, Wave 1 will begin. If no suitable spawn location is found, the raid will fail and not be commenced.
