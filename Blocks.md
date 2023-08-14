@@ -12,6 +12,23 @@ Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find inform
 * ### Sculk Bee Nest
 * ### Sculk Bee Nest Cell
 
+# Infested Blocks
+* ### [Infested Crying Obsidian](https://github.com/TeamPeril/Sculk-Horde/wiki/Infested-Crying-Obsidian)
+* ### Infested Cobbletone
+* ### Infested Stone
+* ### Infested Deepslate
+* ### Infested Sand
+* ### Infested Sandstone
+* ### Infested Red Sand
+* ### Infested Gravel
+* ### Infested Andesite
+* ### Infested Diorite
+* ### Infested Granite
+* ### Infested Calcite
+* ### Infested Tuff
+* ### Infested Terracotta
+* ### Infested Log
+
 # Flora Blocks
 * ### Small Shroom
 * ### Shroom Culture
@@ -20,9 +37,5 @@ Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find inform
 * ### Sculk Short Grass
 * ### Sculk Grass
 
-# Decorative Blocks
+# Other
 * ### Living Rock Block
-* ### Infested Stone
-* ### Infested Sand
-* ### Infested Deepslate
-* ### Infested Log
