@@ -1,4 +1,7 @@
 # Introduction
+
+**WARNING: THIS FEATURE IS ONLY AVAILABLE IN `1.20.1-0.7.0-BETA2` AND ABOVE**
+
 The Sculk Tomb is the source of the Sculk Infestation. It spawns exactly once at around [0,0,0]. Be weary, visiting this location will likely start the infestation of your world.
 
 ![image](https://github.com/TeamPeril/Sculk-Horde/assets/70152741/2e88b0b7-ae6b-4621-9627-fa1ebca5d61b)
