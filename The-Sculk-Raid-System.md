@@ -1,6 +1,6 @@
 # Introduction
 
-**WARNING: THIS FEATURE IS ONLY AVAILABLE IN `1.20.1-0.7.0-BETA11` AND ABOVE**
+**WARNING: THIS FEATURE IS ONLY AVAILABLE IN `1.20.1-0.7.0-BETA2` AND ABOVE**
 
 The Sculk Raid system is a means to enable the horde to spread it's infestation across the land. If a Sculk Enderman investigates a point of interest and finds anything of value to the Horde, a Sculk Raid will commence and attempt to destroy all relevant targets.
 
