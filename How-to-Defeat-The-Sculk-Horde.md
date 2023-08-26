@@ -16,8 +16,8 @@ The following will go into more detail about these topics:
 * Killing Sculk creatures, **permanently** removes resources from the Horde. This is because these creatures require resources to produce.
 
 # Taking out Spreaders
-* The Sculk Node serves as a tool for the Gravemind to organize and spread infestation in the local area. Destroying this Node, while difficult, will massively help stopping the spread.
-* Sculk Bee Hives serve as a home for [Sculk Bees](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee) to gather resources and spread infection. Destroying these will help reduce spread. However, these hives produce resources vital to reversing infestation.
+* The [Sculk Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Node-Structure) serves as a tool for the Gravemind to organize and spread infestation in the local area. Destroying this Node, while difficult, will massively help stopping the spread.
+* [Sculk Bee Hives](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee-Hive-Structure) serve as a home for [Sculk Bees](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee) to gather resources and spread infection. Destroying these will help reduce spread. However, these hives produce resources vital to reversing infestation.
 * [Sculk Mites](https://github.com/TeamPeril/Sculk-Horde/wiki/SculkMite) burrow into mobs to turn their health into mass. Killing them is vital.
 * [Sculk Spore Spewers](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spore-Spewer) spread infection to mobs and spread infestation to blocks. Kill them.
 
