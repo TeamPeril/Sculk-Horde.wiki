@@ -18,7 +18,7 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 
 ## Special Mobs
 * ### The Sculk Creeper
-* ### The Sculk Enderman
+* ### [The Sculk Enderman](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Enderman)
 
 # Info Graphic
 ![mob-showcase](https://user-images.githubusercontent.com/70152741/233275174-65a3673d-8fac-4e98-a81d-4d0bb4c7db8b.png)
