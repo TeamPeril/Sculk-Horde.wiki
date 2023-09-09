@@ -11,4 +11,4 @@ The Sculk Mite is a small mob that seeks out all living things in an attempt to 
 # Features
 * Hunts mobs looking to infect them to spread the Sculk Horde.
 * Once the target is at or below 50% maximum health, it will burrow into the target and infect it.
-* Target will receive status effect, once status effect ends, more Sculk Mites will exit the target and spawn a [Block of Sculk Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Block-of-Sculk-Mass).
+* Target will receive Burrowed status effect, once status effect ends, more Sculk Mites will exit the target and spawn a [Block of Sculk Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Block-of-Sculk-Mass).
