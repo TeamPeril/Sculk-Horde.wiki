@@ -12,5 +12,6 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [Systems](https://github.com/TeamPeril/Sculk-Horde/wiki/Systems)
 * ### [Items](https://github.com/TeamPeril/Sculk-Hoard/wiki/Items)
 * ### [Blocks](https://github.com/TeamPeril/Sculk-Hoard/wiki/Blocks)
+* ### Status Effects
 * ### [Mobs](https://github.com/TeamPeril/Sculk-Hoard/wiki/Mobs)
 * ### [Structures](https://github.com/TeamPeril/Sculk-Horde/wiki/Structures)
