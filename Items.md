@@ -1,6 +1,6 @@
 # Items
 
-* ### [Purification Flask]()
+* ### [Purification Flask](https://github.com/TeamPeril/Sculk-Horde/wiki/Purification-Flask)
 * ### [Infestation Purifier](https://github.com/TeamPeril/Sculk-Horde/wiki/Infestation-Purifier)
 * ### [Calcite Clumps](https://github.com/TeamPeril/Sculk-Horde/wiki/Calcite-Clumps)
 * ### Sculk Resin
