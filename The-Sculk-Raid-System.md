@@ -1,11 +1,9 @@
 # Introduction
 
-**WARNING: THIS FEATURE IS ONLY AVAILABLE IN `1.20.1-0.7.0-BETA2` AND ABOVE**
-
 The Sculk Raid system is a means to enable the horde to spread it's infestation across the land. If a Sculk Enderman investigates a point of interest and finds anything of value to the Horde, a Sculk Raid will commence and attempt to destroy all relevant targets.
 
 # How do Sculk Raids Start?
-Currently, this is a in-development feature. If you wish to enable it, enable experimental features in the Sculk Horde config file. [The Gravemind](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Gravemind-System) must also be in stage Immature or later. Sculk Raids start through two different means. When a Sculk Mob dies, it's position of death will be saved. The Gravemind will then investigate this location to see if there are any Priority Raid Target Blocks (I.E. Beds, Doors, Crafting Tables, etc) in the immediate vicinity. If it finds at least one, the raid cooldown has ended, and this particular area has not been raided for a long time, a Raid will commence.
+[The Gravemind](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Gravemind-System) must also be in stage Immature or later. Sculk Raids start through two different means. When a Sculk Mob dies, it's position of death will be saved. The Gravemind will then investigate this location to see if there are any Priority Raid Target Blocks (I.E. Beds, Doors, Crafting Tables, etc) in the immediate vicinity. If it finds at least one, the raid cooldown has ended, and this particular area has not been raided for a long time, a Raid will commence.
 
 Additionally, if you get the Sculk Lure effect from a Sculk Spore Spewer, your location will be tracked and all positions you visited will be investigated to scout out for Priority Raid Targets.
 
