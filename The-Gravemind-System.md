@@ -19,6 +19,6 @@ There are currently three different states of development.
 * More Sculk Mobs Unlocked to reinforce the horde.
 * Sculk Raids unlocked.
 ## The Mature Stage
-* Description: Currently in development. Only notable difference is that now two Sculk Nodes can be spawned.
+* Description: Currently in development.
 * Sculk Mass Accumulated Required: 20000
 * Sculk Nodes Allowed to Exist: 8
