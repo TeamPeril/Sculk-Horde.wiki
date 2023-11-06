@@ -1,0 +1,23 @@
+## Welcome
+This guide was hand-crafted to help with the content creation process of Sculk Horde. Using this guide will help make sure the content you create is made as easy as possible.
+
+## Getting Started
+* We have a [Wiki](https://github.com/TeamPeril/Sculk-Horde/wiki). I would say about 90% of all things are documented.
+* The Horde will not activate on it's own. You need to visit the [Sculk Tomb](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Sculk-Tomb) at (0,0,0) to activate the horde.
+* There are [commands](https://github.com/TeamPeril/Sculk-Horde/wiki/Commands) available that can be used to understand / manipulate the horde for any of your needs.
+* Our mod is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/sculk-horde) and [Modrinth](https://modrinth.com/mod/sculk-horde?hl=en-US) for Forge only.
+* The most updated version of our mod is on [1.20.1](https://www.curseforge.com/minecraft/mc-mods/sculk-horde/files?page=1&pageSize=20&version=1.20.1). You will not find any of the newest features on the older versions such as 1.19.4 and 1.16.5.
+
+## Beta Versions of our Mods and Modpacks
+All early betas can be found in our [#announcements-vip](https://discord.com/channels/859627726011891723/1127248902815481976) channel on discord
+
+## Need a Premade Modpack?
+If you don't want to make your own modpack, and want a premade experience, check out [Sculk Horde Survival](https://legacy.curseforge.com/minecraft/modpacks/sculk-horde-survival)
+
+## Want to make your own modpack?
+If you wish to make your own, I highly recommend playing with Embedium for performance. It is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) and [Modrinth](https://modrinth.com/mod/embeddium).
+If you are running a server, defiantly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
+
+## Need Help?
+Just ask, we value content creators and we are more than willing to help with bugs, making special tools, or anything else to help you out.
+
