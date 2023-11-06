@@ -10,7 +10,7 @@ The Sculk Node is a structure that serves as a localized brain for the Gravemind
 * Can be located by a very loud heart beat that can be heard from several blocks away. _(Sound Physics-type mods may break this.)_
 * Spawns several [Living Rock Structures](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Living-Rock-Structure) around itself.
 * Can spawn Living Rock Structures on Surface. Good way to locate it.
-* Will only ever spawn from infestation being spread. To find it, search under areas of infestation.
+* Will only ever spawn from infestation being spread. To find it, search near areas of infestation.
 * Can only spawn from Sculk spreading. Sculk Nodes do not spawn near each other.
 * Can be destroyed permanently.
 * Requires diamond tools to break shell open and destroy.
