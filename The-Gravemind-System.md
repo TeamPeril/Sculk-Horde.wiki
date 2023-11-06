@@ -15,10 +15,10 @@ There are currently three different states of development.
 ## The Immature Stage
 * Description: The Horde becomes more organized and more adaptive.
 * Sculk Mass Accumulated Required: 5000
-* Sculk Nodes Allowed to Exist: 1
+* Sculk Nodes Allowed to Exist: 4
 * More Sculk Mobs Unlocked to reinforce the horde.
 * Sculk Raids unlocked.
 ## The Mature Stage
 * Description: Currently in development. Only notable difference is that now two Sculk Nodes can be spawned.
 * Sculk Mass Accumulated Required: 20000
-* Sculk Nodes Allowed to Exist: 2
+* Sculk Nodes Allowed to Exist: 8
