@@ -15,3 +15,4 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [Status Effects](https://github.com/TeamPeril/Sculk-Horde/wiki/Status-Effects)
 * ### [Mobs](https://github.com/TeamPeril/Sculk-Hoard/wiki/Mobs)
 * ### [Structures](https://github.com/TeamPeril/Sculk-Horde/wiki/Structures)
+* ### [Commands](https://github.com/TeamPeril/Sculk-Horde/wiki/Commands)
