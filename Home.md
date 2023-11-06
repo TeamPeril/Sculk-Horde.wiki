@@ -16,3 +16,9 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [Mobs](https://github.com/TeamPeril/Sculk-Hoard/wiki/Mobs)
 * ### [Structures](https://github.com/TeamPeril/Sculk-Horde/wiki/Structures)
 * ### [Commands](https://github.com/TeamPeril/Sculk-Horde/wiki/Commands)
+
+# Our Design Principles
+1. Fun comes first and foremost.
+2. No grind.
+3. Challenge is fun when it is fair and balanced.
+5. In most cases, damage to the world should be reversable.
