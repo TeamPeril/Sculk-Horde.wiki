@@ -8,16 +8,21 @@ This guide was hand-crafted to help with the content creation process of Sculk H
 * Our mod is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/sculk-horde) and [Modrinth](https://modrinth.com/mod/sculk-horde?hl=en-US) for Forge only.
 * The most updated version of our mod is on [1.20.1](https://www.curseforge.com/minecraft/mc-mods/sculk-horde/files?page=1&pageSize=20&version=1.20.1). You will not find any of the newest features on the older versions such as 1.19.4 and 1.16.5.
 
-## Beta Versions of our Mods and Modpacks
+## FAQ
+### 1. Where to find early Betas
 All early betas can be found in our [#announcements-vip](https://discord.com/channels/859627726011891723/1127248902815481976) channel on discord
 
-## Need a Premade Modpack?
+### 2. Is there a premade modpack?
 If you don't want to make your own modpack, and want a premade experience, check out [Sculk Horde Survival](https://legacy.curseforge.com/minecraft/modpacks/sculk-horde-survival)
 
-## Want to make your own modpack?
+### 3. I want to make my own modpack. Where do I start? 
 If you wish to make your own, I highly recommend playing with Embedium for performance. It is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) and [Modrinth](https://modrinth.com/mod/embeddium).
 If you are running a server, defiantly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
 
-## Need Help?
+### 4. Is our mod compatable with multiplayer?
+Yes it is. Whether you are hosting your own server, or using the Essential mod, the mod will work. I highly recommend playing with Embedium for performance. It is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) and [Modrinth](https://modrinth.com/mod/embeddium).
+If you are running a server, defiantly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
+
+### 4. I have a special request and need help.
 Just ask, we value content creators and we are more than willing to help with bugs, making special tools, or anything else to help you out.
 
