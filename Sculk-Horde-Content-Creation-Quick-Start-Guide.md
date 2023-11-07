@@ -9,7 +9,7 @@ This guide was hand-crafted to help with the content creation process of Sculk H
 * The most updated version of our mod is on [1.20.1](https://www.curseforge.com/minecraft/mc-mods/sculk-horde/files?page=1&pageSize=20&version=1.20.1). You will not find any of the newest features on the older versions such as 1.19.4 and 1.16.5.
 
 ## FAQ
-### 1. Where to find early Betas
+### 1. Where can I find early Betas?
 All early betas can be found in our [#announcements-vip](https://discord.com/channels/859627726011891723/1127248902815481976) channel on discord
 
 ### 2. Is there a premade modpack?
@@ -23,6 +23,6 @@ If you are running a server, defiantly recommend Canary. Available on [Curseforg
 Yes it is. Whether you are hosting your own server, or using the Essential mod, the mod will work. I highly recommend playing with Embedium for performance. It is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) and [Modrinth](https://modrinth.com/mod/embeddium).
 If you are running a server, defiantly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
 
-### 4. I have a special request and need help.
+### 4. Can I ask for Help?
 Just ask, we value content creators and we are more than willing to help with bugs, making special tools, or anything else to help you out.
 
