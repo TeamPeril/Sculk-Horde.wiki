@@ -26,3 +26,7 @@ The following will go into more detail about these topics:
 * The [Infestation Purifier](https://github.com/TeamPeril/Sculk-Horde/wiki/Infestation-Purifier) Item is the key to reversing the infestation.
 * Making the Infestation Purifier requires materials that only be located in Sculk Infested Areas.
 * Collecting these materials may not be possible in the earliest stages of Sculk Infestation and you may need to wait until.
+
+# Destroying the Nodes and Disabling the Ancient Sculk Node
+* In order to permanently put a stop to the Horde, you need to destroy all nodes present in the world.
+* You have to kill the Brain Nodes first. Then you have to right click the Ancient Sculk Node with a pure soul to disable it.
