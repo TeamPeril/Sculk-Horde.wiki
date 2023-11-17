@@ -21,4 +21,5 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 1. Fun comes first and foremost.
 2. No grind.
 3. Challenge is fun when it is fair and balanced.
-5. In most cases, damage to the world should be reversable.
+4. In most cases, damage to the world should be reversable.
+5. Avoid modifying vanilla code at all costs.
