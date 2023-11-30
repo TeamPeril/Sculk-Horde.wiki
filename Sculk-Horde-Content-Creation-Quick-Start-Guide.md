@@ -23,7 +23,8 @@ If you are running a server, defiantly recommend Canary. Available on [Curseforg
 ### 4. Is our mod compatable with multiplayer?
 Yes it is. Whether you are hosting your own server, or using the Essential mod, the mod will work. I highly recommend playing with Embedium for performance. It is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) and [Modrinth](https://modrinth.com/mod/embeddium).
 If you are running a server, defiantly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
-Note: There are other performance mods that can be found [here](https://github.com/TheUsefulLists/UsefulMods/blob/main/Performance/Performance120.md). Worth taking a look at.
+
+_Note: There are other performance mods that can be found [here](https://github.com/TheUsefulLists/UsefulMods/blob/main/Performance/Performance120.md). Worth taking a look at._
 
 ### 4. Can I ask for Help?
 Just ask, we value content creators and we are more than willing to help with bugs, making special tools, or anything else to help you out.
