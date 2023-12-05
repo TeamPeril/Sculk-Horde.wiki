@@ -29,4 +29,5 @@ The following will go into more detail about these topics:
 
 # Destroying the Nodes and Disabling the Ancient Sculk Node
 * In order to permanently put a stop to the Horde, you need to destroy all nodes present in the world.
-* You have to kill the Brain Nodes first. Then you have to right click the Ancient Sculk Node with a pure soul to disable it.
+* You have to destroy all Nodes first. Then you have to right click the Ancient Sculk Node with a pure soul to defeat it.
+* This will completely deactivate the horde and stop most spreading mechanics.
