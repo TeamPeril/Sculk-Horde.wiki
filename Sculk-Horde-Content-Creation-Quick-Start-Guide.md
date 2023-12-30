@@ -18,11 +18,11 @@ If you don't want to make your own modpack, and want a premade experience, check
 
 ### 3. I want to make my own modpack. Where do I start? 
 If you wish to make your own, I highly recommend playing with Embedium for performance. It is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) and [Modrinth](https://modrinth.com/mod/embeddium).
-If you are running a server, defiantly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
+If you are running a server, highly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
 
 ### 4. Is our mod compatable with multiplayer?
 Yes it is. Whether you are hosting your own server, or using the Essential mod, the mod will work. I highly recommend playing with Embedium for performance. It is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) and [Modrinth](https://modrinth.com/mod/embeddium).
-If you are running a server, defiantly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
+If you are running a server, highly recommend Canary. Available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/canary) and [Modrinth](https://modrinth.com/mod/canary).
 
 _Note: There are other performance mods that can be found [here](https://github.com/TheUsefulLists/UsefulMods/blob/main/Performance/Performance120.md). Worth taking a look at._
 
