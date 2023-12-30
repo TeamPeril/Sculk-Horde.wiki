@@ -3,7 +3,7 @@ This guide was hand-crafted to help with the content creation process of Sculk H
 
 ## Getting Started
 * We have a [Wiki](https://github.com/TeamPeril/Sculk-Horde/wiki). I would say about 90% of all things are documented.
-* The Horde will not activate on it's own by default. You need to visit the [Sculk Tomb](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Sculk-Tomb) at (0,0,0) to activate the horde.
+* The Horde will not activate on it's own by default. You can activate it in the config or visit the [Sculk Tomb](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Sculk-Tomb) at (0,0,0) to activate the horde.
 * If you wish to AutoStart the horde, check the config file to turn it on or use in-game Sculk Horde config commands. Note this feature will only work if the chunks the Tomb is in are loaded. I added a Mechanism to load the chunks the tomb is expected to be in, but this may or may not work.
 * There are [commands](https://github.com/TeamPeril/Sculk-Horde/wiki/Commands) available that can be used to understand / manipulate the horde for any of your needs.
 * Our mod is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/sculk-horde) and [Modrinth](https://modrinth.com/mod/sculk-horde?hl=en-US) for Forge only.
