@@ -8,6 +8,7 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [How does Infestation of a World Begin?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-Does-the-Sculk-Horde-Infestation-Begin%3F)
 * ### [How to Defeat the Sculk Horde?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-to-Defeat-The-Sculk-Horde)
 * ### [How does the Sculk Horde Spread?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-does-the-Sculk-Horde-Spread)
+* ### [How do I make Sculk Horde, Spore, and From Another World fight?](https://www.youtube.com/watch?v=7V-OlDSzOU8)
 # Features
 * ### [Systems](https://github.com/TeamPeril/Sculk-Horde/wiki/Systems)
 * ### [Items](https://github.com/TeamPeril/Sculk-Hoard/wiki/Items)
