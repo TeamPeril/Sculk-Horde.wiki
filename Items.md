@@ -7,10 +7,5 @@
 * ### Sculk Acid
 * ### [Essence of Purity](https://github.com/TeamPeril/Sculk-Horde/wiki/Essence-Of-Purity)
 * ### [Pure Souls](https://github.com/TeamPeril/Sculk-Horde/wiki/Pure-Souls)
+* ### [Eye of Purity](https://github.com/TeamPeril/Sculk-Horde/wiki/Eye-of-Purity)
 * ### [Crying Souls](https://github.com/TeamPeril/Sculk-Horde/wiki/Crying-Souls)
-
-# Developer Items
-* ### [Warden Beef](https://github.com/TeamPeril/Sculk-Horde/wiki/Warden-Beef)
-* ### The Dev Wand
-* ### The Infestation Conversion Wand
-* ### The Raid Wand
