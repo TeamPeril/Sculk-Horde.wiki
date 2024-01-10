@@ -5,6 +5,7 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 * ### [The Sculk Mite](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite)
 * ### [The Sculk Spore Spewer](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spore-Spewer)
 * ### [The Sculk Bee](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee)
+* ### [The Sculk Phantom](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Phantom)
 
 ## Melee Class Mobs
 * ### [The Sculk Mite Aggressor](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite-Aggressor)
