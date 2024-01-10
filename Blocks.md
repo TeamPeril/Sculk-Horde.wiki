@@ -7,7 +7,8 @@ Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find inform
 * ### [Sculk Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Node)
 * ### [Sculk Summoner](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Summoner)
 * ### [Block of Sculk Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Block-of-Sculk-Mass)
-* ### Living Rock Root Block
+* ### [Living Rock Root Block](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Living-Rock-Structure)
+* ### [Living Rock Block](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Living-Rock-Structure)
 * ### [Calcite Ore](https://github.com/TeamPeril/Sculk-Horde/wiki/Calcite-Ore)
 * ### Sculk Bee Nest
 * ### Sculk Bee Nest Cell
@@ -38,4 +39,3 @@ Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find inform
 * ### Sculk Grass
 
 # Other
-* ### Living Rock Block
