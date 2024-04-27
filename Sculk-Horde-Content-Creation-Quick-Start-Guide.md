@@ -14,7 +14,9 @@ This guide was hand-crafted to help with the content creation process of Sculk H
 All early betas can be found in our [#announcements-vip](https://discord.com/channels/859627726011891723/1127248902815481976) channel on discord
 
 ### 2. Is there a premade modpack?
-If you don't want to make your own modpack, and want a premade experience, check out [Sculk Horde Survival](https://legacy.curseforge.com/minecraft/modpacks/sculk-horde-survival)
+Modpack hasn't been updated in a long while. ~~If you don't want to make your own modpack, and want a premade experience, check out [Sculk Horde Survival](https://legacy.curseforge.com/minecraft/modpacks/sculk-horde-survival)~~
+***
+
 
 ### 3. I want to make my own modpack. Where do I start? 
 If you wish to make your own, I highly recommend playing with Embeddium for performance. It is available on [Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) and [Modrinth](https://modrinth.com/mod/embeddium).
