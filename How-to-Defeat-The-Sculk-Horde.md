@@ -6,7 +6,7 @@ Whether or not the Sculk Horde has only just started to consume your world, or i
 # Defeating the Horde
 
 <details>
-  <summary>Version 0.9 and Onward</summary>
+  <summary>## Version 0.9 and Onward</summary>
   
   There is only one way to permanent defeat the Sculk Horde: killing the Ancient Node. It cannot be broken, exploded, or anything like that. Instead, you must use a Heart of Purity on it. Obtaining this item requires you to do the following:
 
