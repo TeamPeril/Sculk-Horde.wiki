@@ -8,7 +8,14 @@ Whether or not the Sculk Horde has only just started to consume your world, or i
 <details>
   <summary>Mod Version 0.9 and Onward</summary>
   
-  There is only one way to permanent defeat the Sculk Horde: killing the Ancient Node. It cannot be broken, exploded, or anything like that. Instead, you must use a Heart of Purity on it.
+  There is only one way to permanent defeat the Sculk Horde: killing the Ancient Node. It cannot be broken, exploded, or anything like that. Instead, you must use a Heart of Purity on it. Obtaining this item requires you to do the following:
+
+1. Kill 8 Nodes and obtain 8 Chunks' O Brain. Note that this may take a while as there is a cooldown for Nodes to spawn.
+2. Craft a Dormant Heart of the Horde and a Soul Harvester.
+3. Kill non-sculk mobs near the Soul Harvester to absorb souls into it.
+4. Place the Dormant Heart of the Horde to breed life into it.
+5. Take your Active Heart of the Horde, and craft a Heart of Purity.
+6. Right Click the Ancient Node in the Sculk Tomb to permanently defeat the Horde.
 
 # Other Useful Tips
 
