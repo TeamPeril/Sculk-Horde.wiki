@@ -2,6 +2,7 @@
 Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find information on all the blocks added by the mod, including their functions and any special features they may have. Use this page to learn about these blocks and don't forget, for the best experience, consider purchasing a server from [Bisect Hosting](https://bisecthosting.com/mikeatron) to play with your friends.
 
 # Functional Blocks
+* ### [Soul Harvester](https://github.com/TeamPeril/Sculk-Horde/wiki/Soul-Harvester)
 * ### [Infestation Ward Block](https://github.com/TeamPeril/Sculk-Horde/wiki/Infestation-Ward-Blocks)
 * ### [Ancient Sculk Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node)
 * ### [Sculk Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Node)
