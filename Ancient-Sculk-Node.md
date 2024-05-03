@@ -1,5 +1,5 @@
 # Introduction
-The Ancient Sculk Node is a block that can be found in the [Sculk Tomb](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Sculk-Tomb) that is used to start the infestation of your world. If it gets triggered by a Sculk Sensor, and a player in **survival mode** is nearby, this will commence the start of infestation.
+The Ancient Sculk Node is a block that can be found in the [Sculk Tomb](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Sculk-Tomb) that is used to start the infestation of your world. If it gets triggered by the presence of a player in **survival mode**, this will commence the start of infestation.
 
 # Features
 * Only spawns in the Sculk Tomb.
