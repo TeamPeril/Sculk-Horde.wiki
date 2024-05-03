@@ -9,14 +9,14 @@ Whether or not the Sculk Horde has only just started to consume your world, or i
   <summary>Version 0.9 and Onward</summary>
   
   
-There is only one way to permanent defeat the Sculk Horde: killing the Ancient Node. It cannot be broken, exploded, or anything like that. Instead, you must use a Heart of Purity on it. Obtaining this item requires you to do the following:
+There is only one way to permanent defeat the Sculk Horde: killing the [Ancient Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node). It cannot be broken, exploded, or anything like that. Instead, you must use a Heart of Purity on it. Obtaining this item requires you to do the following:
 
-1. Kill 8 Nodes and obtain 8 Chunks' O Brain. Note that this may take a while as there is a cooldown for Nodes to spawn.
+1. Kill 8 [Nodes]((https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Node-Structure)) and obtain 8 Chunks' O Brain. Note that this may take a while as there is a cooldown for Nodes to spawn.
 2. Craft a Dormant Heart of the Horde and a [Soul Harvester](https://github.com/TeamPeril/Sculk-Horde/wiki/Soul-Harvester).
 3. Kill non-sculk mobs near the [Soul Harvester](https://github.com/TeamPeril/Sculk-Horde/wiki/Soul-Harvester) to absorb souls into it.
 4. Place the Dormant Heart of the Horde to breed life into it.
 5. Take your Active Heart of the Horde, and craft a Heart of Purity.
-6. Right Click the Ancient Node in the Sculk Tomb to permanently defeat the Horde.
+6. Right Click the [Ancient Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node) in the Sculk Tomb to permanently defeat the Horde.
 
 # Other Useful Tips
 
@@ -40,11 +40,11 @@ There is only one way to permanent defeat the Sculk Horde: killing the Ancient N
   
   
 There are two ways to defeat the Sculk Horde and save the overworld from it's wrath:
-1. Defeating the Ancient Sculk Node. 
+1. Defeating the [Ancient Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node). 
 2. Starving it of resources.
 
 ### Defeating the Ancient Sculk Node
-* In order to permanently put a stop to the Horde, you need to defeat the Ancient Sculk Node.
+* In order to permanently put a stop to the Horde, you need to defeat the [Ancient Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node).
 * To do this, you have to destroy all [Nodes](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Node-Structure) first.
 * Once you have done this, right-click the Ancient Sculk Node with a pure soul to defeat it.
 * This will completely deactivate the horde and stop most spreading mechanics.
