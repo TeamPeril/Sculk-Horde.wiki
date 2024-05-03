@@ -6,7 +6,7 @@ The Ancient Sculk Node is a block that can be found in the [Sculk Tomb](https://
 * Can by near-by Players in survival mode.
 * Spawns Sculk Spore Spewers when triggered.
 * Will slowly infest the surface of the world above it once triggered.
-* Can not be destroyed. (For now.)
+* Can be defeated.
 
 # Lore
 An ancient relic of an ancient time. No one is quite sure what it was used for, but it was certainly nothing good. The ancient artifact speaks to me, whispers wonders in my head. It tells me to approach it. I had no intention of listening to it at first, but I begin to completely forget why I was so opposed to it in the first place. I will serve a greater purpose.
