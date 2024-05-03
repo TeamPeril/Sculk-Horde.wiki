@@ -3,7 +3,7 @@ The Ancient Sculk Node is a block that can be found in the [Sculk Tomb](https://
 
 # Features
 * Only spawns in the Sculk Tomb.
-* Can be triggered by Sculk Sensors. Player in survival mode must be near-by.
+* Can by near-by Players in survival mode.
 * Spawns Sculk Spore Spewers when triggered.
 * Will slowly infest the surface of the world above it once triggered.
 * Can not be destroyed. (For now.)
