@@ -15,7 +15,7 @@ There is only one way to permanent defeat the Sculk Horde: killing the [Ancient 
 2. Craft a Dormant Heart of the Horde and a [Soul Harvester](https://github.com/TeamPeril/Sculk-Horde/wiki/Soul-Harvester).
 3. Kill non-sculk mobs near the Soul Harvester to absorb souls into it.
 4. Place the [Dormant Heart of the Horde](https://github.com/TeamPeril/Sculk-Horde/wiki/Soul-Harvester) to breed life into it.
-5. Take your Active Heart of the Horde, and craft a [Heart of Purity](https://github.com/TeamPeril/Sculk-Horde/wiki/Heart-of-Purity).
+5. Take your Active Heart of the Horde, and craft a Heart of Purity.
 6. Right Click the [Ancient Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node) in the Sculk Tomb with the Heart of Purity to permanently defeat the Horde.
 
 # Other Useful Tips
