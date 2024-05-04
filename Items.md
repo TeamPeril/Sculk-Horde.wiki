@@ -15,6 +15,7 @@
 * ### [Heart of the Horde](https://github.com/TeamPeril/Sculk-Horde/wiki/Heart-of-the-Horde)
 * ### [Crying Souls](https://github.com/TeamPeril/Sculk-Horde/wiki/Crying-Souls)
 * ### [Calcite Clumps](https://github.com/TeamPeril/Sculk-Horde/wiki/Calcite-Clumps)
+* ### [Chunk O' Brain](https://github.com/TeamPeril/Sculk-Horde/wiki/Chunk-O'-Brain)
 * ### Sculk Resin
 * ### Sculk Acid
 
