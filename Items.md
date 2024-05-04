@@ -12,7 +12,7 @@
 
 ## Sculk Related Items
 * ### [Dormant Heart of the Horde](https://github.com/TeamPeril/Sculk-Horde/wiki/Dormant-Heart-of-the-Horde)
-* ### Heart of the Horde
+* ### [Heart of the Horde](https://github.com/TeamPeril/Sculk-Horde/wiki/Heart-of-the-Horde)
 * ### [Crying Souls](https://github.com/TeamPeril/Sculk-Horde/wiki/Crying-Souls)
 * ### [Calcite Clumps](https://github.com/TeamPeril/Sculk-Horde/wiki/Calcite-Clumps)
 * ### Sculk Resin
