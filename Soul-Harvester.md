@@ -7,5 +7,5 @@ The Soul Harvester is a player-crafted block that can be used to imbue items wit
 * Killing mobs near it fills up the soul meter. 
 * How much each mob fills up is based on the max health of the entity.
 * Only non-sulk mobs can be sacrificed to the Soul Harvester.
-* Once filled, can be used to convert a [Dormant Heart of the Horde](https://github.com/TeamPeril/Sculk-Horde/wiki/Soul-Harvester) into a Heart of the Horde.
+* Once filled, can be used to convert a [Dormant Heart of the Horde](https://github.com/TeamPeril/Sculk-Horde/wiki/Soul-Harvester) into a [Heart of the Horde](https://github.com/TeamPeril/Sculk-Horde/wiki/Heart-of-the-Horde).
 * Be careful with this block, accidents may occur. Team Peril is not responsible for any mishandling of the Soul Harvester.
