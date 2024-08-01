@@ -1,7 +1,10 @@
+# Performance and Utility Mods
 * JEI ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/jei) | [Modrinth](https://modrinth.com/mod/jei)) Almost necessary at this point for viewing modded Minecraft recipes.
 * Embeddium ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/embeddium) | [Modrinth](https://modrinth.com/mod/embeddium)) Really good for client-side performance.
 * Radium Reforged ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/radium-reforged)) Really good for server-side performance on both single player and multiplayer.
 * AI Improvements ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/ai-improvements) | [Modrinth](https://modrinth.com/mod/ai-improvements)) Helps significantly with performance.
+
+# Fun Mods
 * Better Combat ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) | [Modrinth](https://modrinth.com/mod/better-combat)) It makes combat fun, and being able to hit multiple mobs at once is particularly useful.
 * Iron's Spells 'n Spellbooks ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) | [Modrinth](https://modrinth.com/mod/irons-spells-n-spellbooks)) Very fun to use against the Sculk Horde. Many of my beta testers love it. Note: Can be overpowered in late-game.
 * Guard Villagers ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/guard-villagers) | [Modrinth](https://modrinth.com/mod/guard-villagers)) Helps defend villagers against the Sculk to give them a fighting chance.
