@@ -13,4 +13,4 @@ The Sculk Spitter is a ranged attack mob that shoots a digestive acid projectile
 # Features
 * Shoots a projectile at it's enemies.
 * Extremely long range.
-* Targets hit by the projectile get the slowness effect.
+* Targets hit by the projectile get the [Corroded](https://github.com/TeamPeril/Sculk-Horde/wiki/Corroded) effect.
