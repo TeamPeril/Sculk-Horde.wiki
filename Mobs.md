@@ -18,7 +18,7 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 * ### [The Sculk Spitter](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spitter)
 
 ## Support Class Mobs
-* ### The Sculk Witch
+* ### [The Sculk Witch](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Witch)
 
 ## Special Mobs
 * ### The Sculk Creeper
