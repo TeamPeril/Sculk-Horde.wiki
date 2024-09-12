@@ -11,7 +11,7 @@ The Sculk Hatcher is a combat unit that hatches mites out of its body when spott
 * **Target Type(s):** Ignores Infected and mobs equal to or below 50% health. Targets Passives, and Hostiles.
 
 # Features
-* Hunts both passive and hostile mobs.
+* Hunts hostile mobs.
 * Leaves mobs below 50% without killing them so Sculk Mites can infect them.
 * Spawns [Sculk Mites](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite) at the cost of it's own health.
 * Has a lot of armor.
