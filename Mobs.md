@@ -17,6 +17,9 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 ## Ranged Class Mobs 
 * ### [The Sculk Spitter](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spitter)
 
+## Support Class Mobs
+* ### The Sculk Witch
+
 ## Special Mobs
 * ### The Sculk Creeper
 * ### [The Sculk Enderman](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Enderman)
