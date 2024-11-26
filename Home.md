@@ -10,6 +10,8 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [How does the Sculk Horde Spread?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-does-the-Sculk-Horde-Spread)
 * ### [How do I make Sculk Horde, Spore, and From Another World fight?](https://www.youtube.com/watch?v=7V-OlDSzOU8)
 * ### [How do I find Nodes?](https://github.com/TeamPeril/Sculk-Horde/wiki/Eye-of-Purity)
+* ### [What mods pair well with Sculk Horde?](https://github.com/TeamPeril/Sculk-Horde/wiki/Mods-that-Pair-Well-with-Sculk-Horde%3F)
+* ### [How to increase my performance with Sculk Horde?](https://github.com/TeamPeril/Sculk-Horde/wiki/Mods-that-Pair-Well-with-Sculk-Horde%3F)
 # Features
 * ### [Systems](https://github.com/TeamPeril/Sculk-Horde/wiki/Systems)
 * ### [Items](https://github.com/TeamPeril/Sculk-Hoard/wiki/Items)
