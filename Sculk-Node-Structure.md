@@ -18,7 +18,6 @@ The Sculk Node is a structure that serves as a localized brain for the Gravemind
 # Spawn Criteria
 * Must be more than 300 blocks away from any other node. This includes the [Ancient Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node) in the [Sculk Tomb](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Sculk-Tomb).
 * The [Gravemind](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Gravemind-System) must be in [immature stage](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Gravemind-System#the-immature-stage) or above.
-* Must be underground not exposed to the sky.
 * [Accumulated Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mass-System) must be above 4000.
 * Must be below limit of [Max Sculk Nodes](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Gravemind-System#the-immature-stage). (Does Not Include Ancient Node in Sculk Tomb)
 * Chance to spawn from block infestation process. The Location of the infestation must fit all the above criteria.
