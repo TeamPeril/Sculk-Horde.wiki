@@ -1,17 +1,14 @@
 # Introduction
-The Sculk Hatcher is a combat unit that hatches mites out of its body when spotting an enemy.
+The Sculk Hatcher is a combat unit that was designed as an incubator for mites. The creature was designed with a gaping orifice in it's back to birth mites. This unit was designed with higher health, but very weak combat skills. It's main purpose is to birth more mites.
 
-![sculk_hatcher](https://user-images.githubusercontent.com/70152741/233551144-9bc3cd22-8a8b-49cb-85b0-017e191102d2.gif)
-
+![Hatcher](https://github.com/user-attachments/assets/719e83ec-db52-4a3a-9c69-7cdd54ab4ca8)
 
 # Stats
-* **Mob Class:** Melee
-* **Attack Type(s):** Melee.
+* **Mob Class:** Melee, Ranged
+* **Attack Type(s):** Melee, Ranged.
 * **Gravemind Level Required to Spawn:** Immature.
-* **Target Type(s):** Ignores Infected and mobs equal to or below 50% health. Targets Passives, and Hostiles.
+* **Target Type(s):** Targets Hostiles and ignores infested and passives.
 
 # Features
-* Hunts hostile mobs.
-* Leaves mobs below 50% without killing them so Sculk Mites can infect them.
-* Spawns [Sculk Mites](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite) at the cost of it's own health.
-* Has a lot of armor.
+* Will yeet [Sculk Mites](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite) at any targets. Sacrifices health to summon mites.
+* Has higher health and armor, but is weak and slow.
