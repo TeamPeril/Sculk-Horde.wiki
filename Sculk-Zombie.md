@@ -1,14 +1,13 @@
 # Introduction
-The Sculk Zombie is an infested mob that has been assimilated by the Sculk Horde. It is an attack unit designed to be cannon fodder.
+The Sculk Zombie is a basic combat unit that specializes in melee combat. When the Gravemind designed this unit, it sought to give it minor improvements such as calcite hardened hands. Though because it is just cannon fodder, no more than that was granted to it.
 
-![sculk_zombie](https://user-images.githubusercontent.com/70152741/233523805-5a1cde8d-d0ff-476d-853c-f2f3113676d5.gif)
-
+![Zombie](https://github.com/user-attachments/assets/d118d5f2-021c-4a54-8ffc-f3fc8b6ce08c)
 
 # Stats
-* **Mob Class:** Melee
-* **Attack Type(s):** Melee
-* **Gravemind Level Required to Spawn:** Immature.
-* **Target Type(s):** Ignores Infected. Targets Hostiles.
+- **Mob Class:** Melee
+- **Attack Type(s):** Melee
+- **Gravemind Level Required to Spawn:** Any.
+- **Target Type(s):** Ignores Infected and Passive creatures. Targets Hostiles.
 
 # Features
-* Attacks any hostiles that it sees.
+- Attacks living creatures determined to be hostile to the horde.
