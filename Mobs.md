@@ -7,14 +7,12 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 * ### [The Sculk Bee](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee)
 * ### [The Sculk Phantom](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Phantom)
 
-## Melee Class Mobs
+## Combat Class Mobs
 * ### [The Sculk Mite Aggressor](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite-Aggressor)
 * ### [The Sculk Zombie](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Zombie)
 * ### [The Sculk Ravager](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Ravager)
 * ### [The Sculk Hatcher](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Hatcher)
 * ### The Sculk Vindicator
-
-## Ranged Class Mobs 
 * ### [The Sculk Spitter](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spitter)
 
 ## Support Class Mobs
