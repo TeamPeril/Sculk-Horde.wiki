@@ -1,16 +1,17 @@
 # Introduction
-The Sculk Ravager is a heavy unit that is able to take and dish out a lot of damage.
+The Sculk Ravager is a tank unit that was designed to take an dish out damage. However, because of the added bulk, it is slower than a normal ravager. Sculk Spitters can often be seen riding the unit.
 
-![sculk_ravager geo](https://user-images.githubusercontent.com/70152741/233546305-948f8b64-8ae1-4dfa-9056-e5185856e663.gif)
+![Ravager](https://github.com/user-attachments/assets/4c84d873-1495-4870-82ed-9fbab4093fcf)
 
 # Stats
-* **Mob Class:** Melee
-* **Attack Type(s):** Melee, Area of Effect.
-* **Gravemind Level Required to Spawn:** Immature.
-* **Target Type(s):** Targets Hostiles. Does not attack infected mobs.
+- **Mob Class:** Tank, Melee
+- **Attack Type(s):** Melee, Area of Effect.
+- **Gravemind Level Required to Spawn:** Immature.
+- **Target Type(s):** Targets Hostiles. Ignores infested and passive.
 
 # Features
-* Hunts hostiles with brutal persistence.
-* Can do a roar attack to damage enemies around it.
-* Can disable shield when attacking enemies.
-* Can be ridden by other units.
+- Hunts hostiles with brutal persistence.
+- Can do a roar attack to damage enemies around it.
+- Can disable shield when attacking enemies.
+- Can be ridden by other units.
+- Is actually slower than a normal ravager.
