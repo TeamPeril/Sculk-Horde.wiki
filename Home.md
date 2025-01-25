@@ -1,4 +1,4 @@
-# Welcome to the Sculk-Hoard wiki! 
+# Welcome to the Sculk-Horde wiki! 
 
 Welcome to the Sculk Horde Wiki! Here you'll find information about everything related to the Sculk Horde mod, including its mechanics, features, and how to get started. Whether you're a seasoned player or just starting out, this wiki has everything you need to know about this exciting mod. So come explore the Sculk Horde and uncover the secrets it holds!
 
