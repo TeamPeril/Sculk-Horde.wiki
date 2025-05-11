@@ -1,0 +1,12 @@
+# Introduction
+Here are a list of tags you can use for whatever you want.
+
+# Content
+* `"not_infestable"`: Makes blocks uninfestable.
+* `"wards_against_purification"`: Prevents a block and all adjacent neighboring blocks from being able to be touched by purification.
+* `"wards_against_infestation"`: Prevents a block and all adjacent neighboring blocks from being able to be touched by infestation.
+* `"converts_to_crumbling_variant"`: Allows you to make a block explicitly infestable. Not guaranteed to work if block does not follow infestation rules. I.E. No blocks with block entities are infestable under all circumstances.
+* `"sculk_bee_harvestable"`: Sculk Bees will seek out this block and use it to generate mass.
+* `"sculk_raid_target/low_priority"`: Marks a block to be recognized as a low priority target during raids. NOTE: These blocks wont be targeted, but can be used to indicate a raid location. Chests have these rating because they can indicate a player base, but we do not want the horde to specifically seek out these blocks to destroy them.
+* `"sculk_raid_target/medium_priority"`: Marks a block to be recognized as a low priority target during raids.
+* `"sculk_raid_target/high_priority"`: Marks a block to be recognized as a low priority target during raids.
