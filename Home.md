@@ -20,6 +20,7 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [Mobs](https://github.com/TeamPeril/Sculk-Hoard/wiki/Mobs)
 * ### [Structures](https://github.com/TeamPeril/Sculk-Horde/wiki/Structures)
 * ### [Commands](https://github.com/TeamPeril/Sculk-Horde/wiki/Commands)
+* ### [Modding API](https://github.com/TeamPeril/Sculk-Horde/wiki/Modding-API)
 
 # Our Design Principles
 1. Fun comes first and foremost.
