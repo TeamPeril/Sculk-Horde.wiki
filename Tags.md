@@ -1,5 +1,5 @@
 # Introduction
-Here are a list of tags you can use for whatever you want.
+Here are a list of tags you can use for whatever you want. PLEASE VERIFY THESE TAGS EXIST IN THE VERSION OF MY MOD YOU ARE TRYING TO ADD COMPATIBILITY WITH. NOT ALL OF THESE ARE AVAILABLE FOR ALL VERSIONS. I will have your head if you ask me without checking.
 
 # Content
 * `"not_infestable"`: Makes blocks uninfestable.
