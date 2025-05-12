@@ -9,5 +9,5 @@ Here are a list of tags you can use for whatever you want. **PLEASE VERIFY THESE
 * `"sculk_bee_harvestable"`: Sculk Bees will seek out this block and use it to generate mass.
 * `"sculk_raid_target/low_priority"`: Marks a block to be recognized as a low priority target during raids. 
 _NOTE: These blocks wont be targeted, but can be used to indicate a raid location. Chests have these rating because they can indicate a player base, but we do not want the horde to specifically seek out these blocks to destroy them._
-* `"sculk_raid_target/medium_priority"`: Marks a block to be recognized as a low priority target during raids.
-* `"sculk_raid_target/high_priority"`: Marks a block to be recognized as a low priority target during raids.
+* `"sculk_raid_target/medium_priority"`: Marks a block to be recognized as a medium priority target during raids.
+* `"sculk_raid_target/high_priority"`: Marks a block to be recognized as a high priority target during raids.
