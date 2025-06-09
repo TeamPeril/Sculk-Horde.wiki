@@ -12,6 +12,7 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [How do I find Nodes?](https://github.com/TeamPeril/Sculk-Horde/wiki/Eye-of-Purity)
 * ### [What mods pair well with Sculk Horde?](https://github.com/TeamPeril/Sculk-Horde/wiki/Mods-that-Pair-Well-with-Sculk-Horde%3F)
 * ### [How to increase my performance with Sculk Horde?](https://github.com/TeamPeril/Sculk-Horde/wiki/Mods-that-Pair-Well-with-Sculk-Horde%3F)
+* ### [How do I add Sculk Horde to an already generated world?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-to-add-Sculk-Horde-to-existing-world%3F)
 # Features
 * ### [Systems](https://github.com/TeamPeril/Sculk-Horde/wiki/Systems)
 * ### [Items](https://github.com/TeamPeril/Sculk-Hoard/wiki/Items)
