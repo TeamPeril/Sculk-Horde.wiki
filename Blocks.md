@@ -32,6 +32,7 @@ Welcome to the Blocks page of the Sculk Horde mod wiki! Here you can find inform
 * ### Infested Log
 
 # Flora Blocks
+* ### Diseased Kelp
 * ### Small Shroom
 * ### Shroom Culture
 * ### Spike
