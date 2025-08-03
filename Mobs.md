@@ -3,6 +3,8 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 
 ## Infector Class Mobs
 * ### [The Sculk Mite](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite)
+* ### [The Sculk Leech](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Leech)
+* ### [The Sculk Stinger](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Stinger)
 * ### [The Sculk Spore Spewer](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spore-Spewer)
 * ### [The Sculk Bee](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee)
 * ### [The Sculk Phantom](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Phantom)
