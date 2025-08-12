@@ -1,7 +1,7 @@
 # Items
 
 ## Weapons & Tools
-* ###[Blade of Purity]()
+* ### [Blade of Purity](https://github.com/TeamPeril/Sculk-Horde/wiki/Blade-of-Purity)
 
 
 ## Purity Related Items
