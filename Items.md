@@ -3,7 +3,8 @@
 ## Weapons & Tools
 * ### [Blade of Purity](https://github.com/TeamPeril/Sculk-Horde/wiki/Blade-of-Purity)
 * ### [Sculk Sweeper](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Sweeper)
-
+* ### [Diascite Tools](https://github.com/TeamPeril/Sculk-Horde/wiki/Diascite-Tools)
+* ### [Ferriscite Tools](https://github.com/TeamPeril/Sculk-Horde/wiki/Ferriscite-Tools)
 
 ## Purity Related Items
 
