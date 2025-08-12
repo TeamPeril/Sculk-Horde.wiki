@@ -1,5 +1,9 @@
 # Items
 
+## Weapons & Tools
+* ###[Blade of Purity]()
+
+
 ## Purity Related Items
 
 * ### [Heart of Purity](https://github.com/TeamPeril/Sculk-Horde/wiki/Heart-of-Purity)
