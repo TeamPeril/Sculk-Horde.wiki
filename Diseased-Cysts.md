@@ -1,2 +1,2 @@
 # Introduction
-The Diseased Cysts status effect is an infectious effect that can damage and infect other entities near the initial victim. It can be cured using a [Purification Flask](https://github.com/TeamPeril/Sculk-Horde/wiki/Purification-Flask).
+The Diseased Cysts status effect is an infectious effect that can damage and infect other entities near the initial victim. Once you reach 50% health or lower, you receive the [Burrowed Effect](https://github.com/TeamPeril/Sculk-Horde/wiki/Burrowed). It can be cured using a [Purification Flask](https://github.com/TeamPeril/Sculk-Horde/wiki/Purification-Flask).
