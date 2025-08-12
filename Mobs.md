@@ -7,6 +7,7 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 * ### [The Sculk Stinger](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Stinger)
 * ### [The Sculk Spore Spewer](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spore-Spewer)
 * ### [The Sculk Bee](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee)
+* ### [The Sculk Squid](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Squid)
 * ### [The Sculk Phantom](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Phantom)
 
 ## Combat Class Mobs
