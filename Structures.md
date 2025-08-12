@@ -7,4 +7,4 @@ Sculk Horde a few important structures to the game.
 3. [The Ancient Sculk Node](https://github.com/TeamPeril/Sculk-Horde/wiki/Ancient-Sculk-Node)
 4. [Sculk Nodes](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Node-Structure)
 5. [Sculk Bee Hives](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Bee-Hive-Structure)
-6. [Soulite Crystals]()
+6. [Soulite Crystals](https://github.com/TeamPeril/Sculk-Horde/wiki/Soulite-Crystal-Structure)
