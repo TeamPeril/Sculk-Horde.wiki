@@ -12,14 +12,17 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 ## Combat Class Mobs
 * ### [The Sculk Mite Aggressor](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite-Aggressor)
 * ### [The Sculk Zombie](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Zombie)
+* ### [The Sculk Spitter](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spitter)
 * ### [The Sculk Ravager](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Ravager)
+* ### [The Sculk Sheep](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Sheep)
 * ### [The Sculk Hatcher](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Hatcher)
 * ### The Sculk Vindicator
-* ### [The Sculk Spitter](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spitter)
+
+
 
 ## Support Class Mobs
 * ### [The Sculk Witch](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Witch)
 
 ## Special Mobs
-* ### The Sculk Creeper
+* ### [The Sculk Creeper](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Creeper)
 * ### [The Sculk Enderman](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Enderman)
