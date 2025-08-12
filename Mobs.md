@@ -14,7 +14,7 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 * ### [The Sculk Mite Aggressor](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Mite-Aggressor)
 * ### [The Sculk Salmon](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Salmon)
 * ### [The Sculk Zombie](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Zombie)
-* ### [The Sculk Salmon](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Squid)
+* ### [The Sculk Squid](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Squid)
 * ### [The Sculk Spitter](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Spitter)
 * ### [The Sculk Ravager](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Ravager)
 * ### [The Sculk Sheep](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Sheep)
