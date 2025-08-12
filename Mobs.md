@@ -16,7 +16,7 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 * ### [The Sculk Ravager](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Ravager)
 * ### [The Sculk Sheep](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Sheep)
 * ### [The Sculk Hatcher](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Hatcher)
-* ### The Sculk Vindicator
+* ### [The Sculk Vindicator](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Vindicator)
 
 
 
