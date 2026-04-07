@@ -11,7 +11,7 @@ Additionally, if you get the Sculk Lure effect, your location will be tracked an
 A Sculk Enderman will be sent to investigate the location. If it is not killed within the specified time limit, the next stage of the Raid will start. If you do manage to kill the Sculk Enderman, you will have successfully prevented the raid!
 
 # Waves
-There are currently 10 waves. Each wave last a maximum of 15 minutes. A wave will end once it reaches the alloted time or if you kill all wave participants. Wave participants will have the glowing effect. Each wave you will meet an army of Sculk foes escorting Sculk Creepers. These creepers will attempt to destroy Priority Raid Targets(I.E. Beds, Doors, Crafting Tables, etc). It is your job to stop them from destroying these objectives. The escorts of these creepers will attempt to stop you from killing these creepers.
+There are currently 10 waves. Each wave last a maximum of 15 minutes. A wave will end once it reaches the alloted time or if you kill all wave participants. Wave participants will have the glowing effect. Each wave you will meet an army of Sculk foes escorting Sculk Creepers. These creepers will attempt to infest Priority Raid Targets(I.E. Beds, Doors, Crafting Tables, etc). It is your job to stop them from infesting these objectives. The escorts of these creepers will attempt to stop you from killing these creepers.
 
 # The Final Wave
 Once you reach the final wave, the Sculk Enderman Boss will appear. He is really strong and will use all his special abilities against you. Your in the fight for your life.
