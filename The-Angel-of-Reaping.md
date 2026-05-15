@@ -9,6 +9,8 @@ The Angel of Reaping is a very dangerous foe that gets dispatched to take out hi
 
 # Features
 * Spawns from the Hit Squad Event.
-* Gets stronger if you kill it, gets weaker if it kills you.
+* Gets more difficult if you kill it, gets weaker if it kills you.
 * Possess several magic abilities depending on what difficulty level the Reaper is.
+* The difficulty of individual abilities is affected by the difficulty level of the reaper.
+* Difficulty is affected by weakness effect.
 * The Zoltraak ability can be deflected by using a shield and the exact time of impact.
