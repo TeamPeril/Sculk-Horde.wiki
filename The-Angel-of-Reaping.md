@@ -13,7 +13,7 @@ The Angel of Reaping is a very dangerous foe that gets dispatched to take out hi
 * Possess several magic abilities depending on what difficulty level the Reaper is.
 * The difficulty of individual abilities is affected by the difficulty level of the reaper.
 * Difficulty is affected by weakness effect.
-* The Zoltraak ability can be deflected by using a shield at the exact time of impact.
+* The Zoltraak ability can be deflected by using a shield at the time of impact.
 
 # Extras
 ## Credit
