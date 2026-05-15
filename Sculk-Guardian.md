@@ -1,4 +1,5 @@
 # Information
+<img width="500" height="500" alt="sculk_guardian" src="https://github.com/user-attachments/assets/66e4a09c-23b0-4ae4-b96e-5291c759ed53" />
 
 The Sculk Guardian is a ranged-aquatic unit that spits acid balls at it's enemies. These exploding acid balls create an area of effect cloud that induces corrosion.
 
