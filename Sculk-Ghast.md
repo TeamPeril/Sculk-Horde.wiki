@@ -1,4 +1,6 @@
 # Information
+<img width="500" height="500" alt="sculk_ghast" src="https://github.com/user-attachments/assets/e934bf0c-fe26-465a-bb4e-5eae685d4aec" />
+
 The Sculk Ghast is a towering threat looming on the Horizon. It acts as an armed and mobile troop factory, being able to produce units on the fly, while launching fireballs to kill targets.
 
 * Mob Class: Combat
