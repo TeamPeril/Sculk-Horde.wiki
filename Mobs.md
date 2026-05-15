@@ -29,4 +29,4 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 ## Special Mobs
 * ### [The Sculk Creeper](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Creeper)
 * ### [The Sculk Enderman](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Enderman)
-* ### [The Angel of Reaping]()
+* ### The Angel of Reaping
