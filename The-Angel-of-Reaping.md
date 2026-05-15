@@ -1,4 +1,5 @@
 # Information
+<img width="500" height="500" alt="sculk_soul_reaper" src="https://github.com/user-attachments/assets/092be55b-0dc0-41c7-a4a4-7f09f1aa521c" />
 
 The Angel of Reaping is a very dangerous foe that gets dispatched to take out high value targets to the Gravemind. It leads a hitsquad and will seek you out when you are within range of a Node.
 
