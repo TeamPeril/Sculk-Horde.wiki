@@ -20,7 +20,7 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 * ### [The Sculk Hatcher](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Hatcher)
 * ### [The Sculk Vindicator](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Vindicator)
 * ### The Sculk Guardian
-* ### The Sculk Ghast
+* ### [The Sculk Ghast](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Ghast)
 
 ## Support Class Mobs
 * ### [The Sculk Witch](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Witch)
