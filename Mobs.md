@@ -19,6 +19,8 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 * ### [The Sculk Sheep](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Sheep)
 * ### [The Sculk Hatcher](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Hatcher)
 * ### [The Sculk Vindicator](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Vindicator)
+* ### The Sculk Guardian
+* ### The Sculk Ghast
 
 ## Support Class Mobs
 * ### [The Sculk Witch](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Witch)
@@ -27,3 +29,4 @@ Welcome to the Mobs page of the Sculk Horde wiki! In this page, you'll find deta
 ## Special Mobs
 * ### [The Sculk Creeper](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Creeper)
 * ### [The Sculk Enderman](https://github.com/TeamPeril/Sculk-Horde/wiki/Sculk-Enderman)
+* ### [The Angel of Reaping]()
