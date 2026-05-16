@@ -21,9 +21,9 @@ The Sculk Ghast is a towering threat looming on the Horizon. It acts as an armed
 - Model - pilotmoo
 - Sounds - Bioscar 
 - Animations - Potato345
-- Concept Art - AeroHearts
+- Concept Art - [AeroHearts](https://www.tumblr.com/blog/aerotrueheart)
 
-## Concept Art By AeroHearts
+## Concept Art By [AeroHearts](https://www.tumblr.com/blog/aerotrueheart)
 <img width="530" height="500" alt="wNwAAAABJRU5ErkJggg" src="https://github.com/user-attachments/assets/d460b7bd-b358-4a37-b519-09e22953812b" />
 <img width="400" height="500" alt="PXL_20250628_091242825" src="https://github.com/user-attachments/assets/f93b225c-968d-4f0d-bfb8-262df1cc61ab" />
 
