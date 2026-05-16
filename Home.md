@@ -15,6 +15,7 @@ Welcome to the Sculk Horde Wiki! Here you'll find information about everything r
 * ### [How do I add Sculk Horde to an already generated world?](https://github.com/TeamPeril/Sculk-Horde/wiki/How-to-add-Sculk-Horde-to-existing-world%3F)
 # Features
 * ### [Systems](https://github.com/TeamPeril/Sculk-Horde/wiki/Systems)
+* ### [Events](https://github.com/TeamPeril/Sculk-Horde/wiki/Events)
 * ### [Items](https://github.com/TeamPeril/Sculk-Hoard/wiki/Items)
 * ### [Blocks](https://github.com/TeamPeril/Sculk-Hoard/wiki/Blocks)
 * ### [Status Effects](https://github.com/TeamPeril/Sculk-Horde/wiki/Status-Effects)
