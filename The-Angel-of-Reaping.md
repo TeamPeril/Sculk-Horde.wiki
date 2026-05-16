@@ -5,8 +5,7 @@ The Angel of Reaping is a very dangerous foe that gets dispatched to take out hi
 
 * Mob Class: Boss
 * Attack Type(s): Melee and Ranged
-* Gravemind Level Required to Spawn: Mature.
-* Target Type(s): Targets Hostiles.
+* Target Type(s): Targets Hostiles
 
 # Features
 * Spawns from the Hit Squad Event.
