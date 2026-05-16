@@ -1,3 +1,3 @@
-- ### The Raid Event
+- ### [The Raid Event](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Sculk-Raid-System)
 - ### The Hit Squad Event
 - ### The Ghast Deployment Event
