@@ -21,7 +21,7 @@ The Angel of Reaping is a very dangerous foe that gets dispatched to take out hi
 - Model - Mikeatron
 - Animations - Potato345
 - Textures - Moonlitlamps & 21Fishbowls
-- Concept Art - AeroHearts
-## Concept Art by AeroHearts
+- Concept Art - [AeroHearts](https://www.tumblr.com/blog/aerotrueheart)
+## Concept Art by [AeroHearts](https://www.tumblr.com/blog/aerotrueheart)
 <img width="500" height="650" alt="Sculk_Reaper-1" src="https://github.com/user-attachments/assets/413ff767-c48b-42a7-b31d-0b863cfaa770" />
 
