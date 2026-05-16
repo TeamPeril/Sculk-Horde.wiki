@@ -3,4 +3,4 @@ The Gravemind uses what I call the event system to trigger events based on playe
 # Events
 - ### [The Raid Event](https://github.com/TeamPeril/Sculk-Horde/wiki/The-Sculk-Raid-System)
 - ### [The Hit Squad Event](https://github.com/TeamPeril/Sculk-Horde/wiki/Hit-Squad-Event)
-- ### The Ghast Deployment Event
+- ### [The Ghast Deployment Event](https://github.com/TeamPeril/Sculk-Horde/wiki/Ghast-Deployment-Event)
