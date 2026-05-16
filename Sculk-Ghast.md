@@ -13,7 +13,7 @@ The Sculk Ghast is a towering threat looming on the Horizon. It acts as an armed
 * Produces and drops units below itself when in combat.
 * Fires a slightly homing fireball projectile. The fireball does damage and sets entities on fire, but does not set blocks on fire.
 * Picks up idle units off the ground to then spawn them later. This includes units from other mods considered friendly.
-* This unit gets dispatched by the Gravemind to take out high priority targets.
+* This unit gets dispatched by the Gravemind to take out high priority targets in the [Ghast Deployment Event](https://github.com/TeamPeril/Sculk-Horde/wiki/Ghast-Deployment-Event).
 
 # Extras
 ## Credit
