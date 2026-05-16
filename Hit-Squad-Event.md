@@ -3,7 +3,7 @@ The Hit Squad event occurs when a player is considered to be a high priority thr
 # Details
 ## Requirements
 - Gravemind must be Mature.
-- Game difficulty must be Normal and above.
+- Game difficulty must be Hard.
 - Player must destroy at least two nodes.
 - A node must be present in your dimension and at least 100 blocks away.
 ## Features
