@@ -3,7 +3,7 @@ The Ghast Deployment event occurs when the Gravemind recognizes a high threat le
 # Details
 ## Requirements
 - Gravemind must be Mature.
-- Game difficulty must be Normal or Hard.
+- Game difficulty must be Hard.
 - A node must be present in the dimension.
 - If the target is a mob, it must have killed over a hundred sculk mobs.
 ## Features
