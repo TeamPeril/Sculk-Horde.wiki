@@ -12,5 +12,9 @@ The Sculk Leech is a small aquatic mob that seeks out all living things in an at
 * Once the target is at or below 50% maximum health, it will burrow into the target and infect it.
 * Target will receive Burrowed status effect, once status effect ends, more Sculk Leeches will exit the target and spawn a [Block of Sculk Mass](https://github.com/TeamPeril/Sculk-Horde/wiki/Block-of-Sculk-Mass).
 
-# Credits
-The Local Group for the model, texture, and animations.
+# Extras
+## Credit
+- Texture - The Local Group
+- Model - The Local Group
+- Sounds - Riley
+- Animations - The Local Group
