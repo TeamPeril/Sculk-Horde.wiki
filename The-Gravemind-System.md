@@ -10,15 +10,18 @@ There are currently three different states of development.
 
 ## The Undeveloped Stage
 * Description: The state that the Gravemind is in when the world starts. The Sculk Horde is unorganized and chaotic.
-* Sculk Mass Accumulated Required: None
-* Sculk Nodes Allowed to Exist: 0
+* Mass Accumulated Required: None
+* Nodes Allowed to Exist: 0
 ## The Immature Stage
 * Description: The Horde becomes more organized and more adaptive.
-* Sculk Mass Accumulated Required: 5000
-* Sculk Nodes Allowed to Exist: 4
-* More Sculk Mobs Unlocked to reinforce the horde.
-* Sculk Raids unlocked.
+* Mass Accumulated Required: 5000
+* Nodes Allowed to Exist: 4
+* More units unlocked to reinforce the horde.
+* Raids will now be dispatched.
 ## The Mature Stage
-* Description: Currently in development.
-* Sculk Mass Accumulated Required: 20000
-* Sculk Nodes Allowed to Exist: 8
+* Description: The Horde has reached it's final stage of development and intelligence.
+* Mass Accumulated Required: 20000
+* Nodes Allowed to Exist: 8
+* More units unlocked to reinforce the horde.
+* Ghast Deployments will now be dispatched.
+* Hit Squads will now be dispatched.
