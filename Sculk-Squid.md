@@ -13,3 +13,12 @@ The Sculk Squid is a fast moving infestor designed to harvest mass from as many 
 * Focuses on inflicting burrowed upon all creatures, swiftly moving between targets.
 * The sleek design paired with the unmatched ability to infest also means it is very weak with less health.
 
+# Extras
+## Credit
+- Texture - [MoonLitLamps](https://moonlitlamps.carrd.co/)
+- Model - Miokeatron
+- Animations - Potato345
+- Concept Art - [AeroHearts](https://www.tumblr.com/blog/aerotrueheart)
+
+## Concept Art By [AeroHearts](https://www.tumblr.com/blog/aerotrueheart)
+<img width="500" height="300" alt="image-11" src="https://github.com/user-attachments/assets/6b88f22c-0c74-4dfe-91b9-a4fa030e2008" />
